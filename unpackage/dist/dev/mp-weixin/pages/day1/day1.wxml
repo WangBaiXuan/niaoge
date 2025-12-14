@@ -1,0 +1,1 @@
+<view class="container"><text class="title">今天继续观察饮食习惯</text><text class="content"> 给鸟准备清水和鸟粮，保持干净整洁。观察它是否主动进食，适应环境。 </text><button class="btn" bindtap="{{a}}">明白了</button></view>

@@ -1,0 +1,13 @@
+{
+  "pages": [
+    { "path": "pages/day0/day0", "style": { "navigationBarTitleText": "Day 0" } },
+    { "path": "pages/day1/day1", "style": { "navigationBarTitleText": "Day 1" } },
+    { "path": "pages/day2/day2", "style": { "navigationBarTitleText": "Day 2" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "鸟格",
+    "navigationBarBackgroundColor": "#42b983",
+    "backgroundColor": "#ffffff"
+  }
+}

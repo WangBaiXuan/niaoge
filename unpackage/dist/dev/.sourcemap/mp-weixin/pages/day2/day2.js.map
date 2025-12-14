@@ -1,0 +1,1 @@
+{"version":3,"file":"day2.js","sources":["pages/day2/day2.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Users/yajin/Documents/HBuilderProjects/niaoge/pages/day2/day2.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}
